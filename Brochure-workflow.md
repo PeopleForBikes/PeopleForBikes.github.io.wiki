@@ -16,7 +16,33 @@ This part will guide you through the steps to convert the City Ratings CSV file 
 ```bash
 git clone git@github.com:PeopleForBikes/retrieve.git
 cd retrieve
-cargo run  --example to_csv
+cargo run --example to_csv
 ```
 
 The shortcode CSV file gets generated at `examples/output/shortcodes.csv`.
+
+## Generate the brochures
+
+```bash
+cd ${PFB_HOME}
+git@github.com:PeopleForBikes/svggloo.git
+cd svggloo
+```
+
+Copy the shortcode file:
+
+```bash
+cp ../retrieve/examples/output/shortcodes.csv examples/brochure/brochure_full.csv
+```
+
+Then for testing you can extract random cities using `xsv`:
+
+```bash
+xsv sample 10 examples/brochure/brochure_full.csv > examples/brochure/brochure.csv
+```
+
+And finally, render the brochures:
+
+```bash
+cargo run -q --example brochure
+```
