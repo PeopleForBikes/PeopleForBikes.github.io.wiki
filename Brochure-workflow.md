@@ -32,7 +32,7 @@ cd svggloo
 Copy the shortcode file:
 
 ```bash
-cp ../retrieve/examples/output/shortcodes.csv examples/brochure/brochure_full.csv
+cp ../retrieve/retrieve/examples/output/shortcodes.csv examples/brochure/brochure_full.csv
 ```
 
 Then for testing you can extract random cities using `xsv`:
