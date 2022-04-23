@@ -43,6 +43,12 @@ Then for testing you can extract random 10 cities using [xsv]:
 xsv sample 10 examples/brochure/brochure_full.csv > examples/brochure/brochure.csv
 ```
 
+Otherwise just rename the file to `brochure.csv`:
+
+```bash
+mv examples/brochure/brochure_full.csv examples/brochure/brochure.csv
+```
+
 And finally, render the brochures:
 
 ```bash
