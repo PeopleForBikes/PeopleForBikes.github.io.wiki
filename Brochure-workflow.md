@@ -35,7 +35,7 @@ Copy the shortcode file:
 cp ../retrieve/retrieve/examples/output/shortcodes.csv examples/brochure/brochure_full.csv
 ```
 
-Then for testing you can extract random cities using `xsv`:
+Then for testing you can extract random cities using [xsv]:
 
 ```bash
 xsv sample 10 examples/brochure/brochure_full.csv > examples/brochure/brochure.csv
@@ -46,3 +46,5 @@ And finally, render the brochures:
 ```bash
 cargo run -q --example brochure
 ```
+
+[xsv]: https://github.com/burntsushi/xsv
