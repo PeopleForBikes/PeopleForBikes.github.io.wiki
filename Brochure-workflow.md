@@ -35,7 +35,7 @@ Copy the shortcode file:
 cp ../retrieve/retrieve/examples/output/shortcodes.csv examples/brochure/brochure_full.csv
 ```
 
-Then for testing you can extract random cities using [xsv]:
+Then for testing you can extract random 10 cities using [xsv]:
 
 ```bash
 xsv sample 10 examples/brochure/brochure_full.csv > examples/brochure/brochure.csv
@@ -46,5 +46,13 @@ And finally, render the brochures:
 ```bash
 cargo run -q --example brochure
 ```
+
+> _Remark: the "brochure" example is just a convenience "script". The same can be achieved directly with `svggloo` with the following commands:_
+>```bash
+># From Cargo
+>cargo run -- -e --field co --field st --field ci "examples/brochure/brochure.svg" "examples/brochure/output"
+># From SVGgloo
+>svggloo -e --field co --field st --field ci "examples/brochure/brochure.svg" "examples/brochure/output"
+>```
 
 [xsv]: https://github.com/burntsushi/xsv
