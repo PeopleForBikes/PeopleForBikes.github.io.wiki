@@ -1,6 +1,8 @@
 ## Requirements
 
-- Rust: <https://www.rust-lang.org/tools/install>
+- git
+- [Rust]
+- [xsv] (optional)
 
 ## General setup
 
@@ -55,4 +57,5 @@ cargo run -q --example brochure
 >svggloo -e --field co --field st --field ci "examples/brochure/brochure.svg" "examples/brochure/output"
 >```
 
+[rust]: https://www.rust-lang.org/tools/install
 [xsv]: https://github.com/burntsushi/xsv
